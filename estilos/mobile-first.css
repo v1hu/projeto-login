@@ -1,6 +1,15 @@
 @charset "UTF-8";
 
-/* Paleta de Cores:
+
+/* ----------- Typical Device Breakpoints -------------
+
+Pequenas telas: até 600px > (css mobile first)
+
+Celular: 600px até 768px > (css mobile first)
+
+-------------------------------------------------------
+
+-------- Paleta de Cores: --------------
 
 verde = #49a09d
 lilás = #5f2c82
@@ -65,6 +74,9 @@ section#login {
         height: 500px;
         border-radius: 20px;
         box-shadow: 0 0 10px rgba(0, 0, 0, 0.450);
+
+        transition: width .3s, heigth .3s;
+        transition-timing-function: ease;
 
 }
 
